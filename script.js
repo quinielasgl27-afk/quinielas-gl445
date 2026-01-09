@@ -24,7 +24,7 @@ let quinielas = [];
 let seleccionActual = [];
 
 // FECHA LÍMITE: 09-01-2026 14:00:00
-const fechaCierre = new Date("2026-01-09T14:00:00");
+const fechaCierre = new Date("2026-01-09T14:20:00");
 
 /****************************
  * PINTAR PARTIDOS
@@ -244,3 +244,4 @@ function contador() {
 }
 
 contador();
+
